@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mubeen Tea Shop | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mubeen Tea Shop</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu / Order</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <h2>Fresh Tea Available</h2>
+        <h3>Enjoy a warm cup of tea, made fresh for you.</h3>
+        <div class="images">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=300" alt="Fresh tea">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=300" alt="A cup of tea">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=300" alt="Tea being served">
+            <img src="https://images.unsplash.com/photo-1563911892437-1feda0179e1b?w=300" alt="Tea leaves">
+        </div>
+
+        <section id="menu" class="box">
+            <h2>Our Menu</h2>
+            <p>Simple Tea - Rs. 10 per cup</p>
+            <p>Special Tea - Rs. 50</p>
+            <p>Milk Tea - Rs. 20</p>
+            <p>Green Tea - Rs. 20</p>
+            <h3>Order Simple Tea</h3>
+            <p>Price per cup: Rs. 10</p>
+            <button onclick="decrease()">-</button>
+            <span id="cups">0</span>
+            <button onclick="increase()">+</button>
+            <p>Total Bill: Rs. <span id="total">0</span></p>
+        </section>
+
+        <section id="reviews" class="box">
+            <h2>Customer Reviews</h2>
+            <p>Tell us what you think about our tea.</p>
+            <input type="text" id="name" placeholder="Enter your name">
+            <textarea id="review" placeholder="Write your review"></textarea>
+            <button onclick="addReview()">Submit Review</button>
+            <h3>Our Customers Say:</h3>
+            <p id="showReview"></p>
+        </section>
+
+        <section id="contact" class="box">
+            <h2>Contact Us</h2>
+            <p>Phone: 03136048930</p>
+            <p>Email: mubeengamail.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Thank you for visiting Mubeen Tea Shop!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
